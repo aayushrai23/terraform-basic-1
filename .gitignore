@@ -1,0 +1,10 @@
+# Terraform files
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+*.tfvars
+
+# OS files
+.DS_Store
+
+# IDE files
